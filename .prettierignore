@@ -1,0 +1,9 @@
+node_modules
+**/*.yml
+**/*.md
+**/*.html
+
+./dist
+
+.idea
+.git
