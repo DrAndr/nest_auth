@@ -2,8 +2,9 @@ node_modules
 **/*.yml
 **/*.md
 **/*.html
+**/__generated__
 
+.*
 ./dist
-
 .idea
 .git

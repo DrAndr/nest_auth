@@ -12,6 +12,7 @@
     "baseUrl": "./",
     "incremental": true,
     "skipLibCheck": true,
+    "moduleResolution": "node",
     "esModuleInterop": true,
     "isolatedModules": true,
     "strictNullChecks": true,

@@ -21,7 +21,7 @@ services:
     ports:
       - 6379:6379
     command:
-      - redis-server --requirepass ${REDIS_PASSWORD}
+      ["redis-server", "--requirepass", $REDIS_PASSWORD]
     volumes:
       - redis_data:/data
     networks:
@@ -33,6 +33,3 @@ volumes:
 
 networks:
   backend:
-
-
-

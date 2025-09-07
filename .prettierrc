@@ -13,6 +13,7 @@
     "decorators-legacy",
     "typescript"
   ],
+  "@typescript-eslint/no-unnecessary-type-assertion": "off",
   "importOrder": ["<THIRD_PARTY_MODULES>", "^@/(.*)$", "^../(.*)", "^./(.*)"],
   "plugins": ["@trivago/prettier-plugin-sort-imports"]
 }
